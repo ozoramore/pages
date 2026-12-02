@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="generator" content="zola">
+<meta name="color-scheme" content="light dark"><link rel="stylesheet" href="https://t2arc.net/index.css"><link rel="icon" href="/icon.svg" type="image/svg+xml">
+<title>t2arc.net &gt; dcコマンドって何なのよ</title>
+</head>
+<body>
+<header>
+<div class="breadcrumb"><a href="/">t2arc.net</a>/<a href="https://t2arc.net/entry/">記事一覧</a>/</div>
+<h1>dcコマンドって何なのよ</h1>
+<p class="description">調べた上で、今後も使うことはないと思う…。</p>
+</header>
+<main><p>この記事は<a rel="external" href="https://adventar.org/calendars/12811">しょぼねこ Advent Calendar 2026</a>の2日目の記事です。</p>
+<hr />
+<p>Un*x系のshellでうねうねと操作をしていると、
+<code>cd</code> しようとして <code>dc</code> してしまうことがありますよね。
+そうじゃない人はこれからそうなります。</p>
+<pre><code>dc: Will not attempt to process directory ../
+</code></pre>
+<p>みたいな出力でtypoしたことに気付きかなりのストレス源であるコイツの正体は…、<br />
+逆ポーランド式電卓です。
+そんなことは <a rel="external" href="https://linux.die.net/man/1/dc"><code>man dc(1)</code></a>
+を読めばいいので今回問題にはしません、使い方とかもどうでもいいんですよ。使わないので。</p>
+<p>というか、かつてのHPのRPN電卓が必携だったような時代ならともかく現代の開発環境にRPN電卓っていらないですよね。</p>
+<p>もはやユーザのtypoを笑い<a rel="external" href="https://github.com/nvbn/thefuck"><code>fuck</code></a> を妨害することだけが存在意義。
+じゃあ <code>dc</code> って邪魔だから消せば良いじゃん、と思うじゃないですか、そうはいかない。</p>
+<p><code>dc</code> は<a rel="external" href="https://www.gnu.org/software/bc/">GNU bc</a>を入れると抱き合わせで入ります。
+<a rel="external" href="https://www.kernel.org/doc/html/latest/process/changes.html"><code>bc</code>はLinuxのビルドに不可欠な依存関係</a>
+なので、Linux開発者の手元にはだいたい入るわけです。</p>
+<p>ひどいですね。</p>
+</main>
+<footer>
+<p>注があるものを除いて, このサイトの内容物は
+<a href="https://creativecommons.org/licenses/by/4.0/">クリエイティブ・コモンズ 表示 4.0ライセンス</a>
+の下に提供されています。</p>
+<p class="lastupdate">2026-12-02T12:45:00+0900</p>
+</footer>
+</body>
+</html>
