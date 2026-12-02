@@ -11,26 +11,43 @@
 <header>
 <div class="breadcrumb"><a href="/">t2arc.net</a>/<a href="https://t2arc.net/entry/">記事一覧</a>/</div>
 <h1>dcコマンドって何なのよ</h1>
-<p class="description">調べた上で、今後も使うことはないと思う…。</p>
+<p class="description">unaliasしておきましょう。</p>
 </header>
 <main><p>この記事は<a rel="external" href="https://adventar.org/calendars/12811">しょぼねこ Advent Calendar 2026</a>の2日目の記事です。</p>
 <hr />
-<p>Un*x系のshellでうねうねと操作をしていると、
-<code>cd</code> しようとして <code>dc</code> してしまうことがありますよね。
-そうじゃない人はこれからそうなります。</p>
+<p>Un*x系のshellでうねうねと操作をしているとき、
+<code>cd</code> しようとして <code>dc</code> してしまうことがありませんか？
+誰にだってありますよね。<sup class="footnote-reference"><a href="#1">1</a></sup></p>
 <pre><code>dc: Will not attempt to process directory ../
 </code></pre>
-<p>みたいな出力でtypoしたことに気付きかなりのストレス源であるコイツの正体は…、<br />
-逆ポーランド式電卓です。
-そんなことは <a rel="external" href="https://linux.die.net/man/1/dc"><code>man dc(1)</code></a>
-を読めばいいので今回問題にはしません、使い方とかもどうでもいいんですよ。使わないので。</p>
-<p>というか、かつてのHPのRPN電卓が必携だったような時代ならともかく現代の開発環境にRPN電卓っていらないですよね。</p>
-<p>もはやユーザのtypoを笑い<a rel="external" href="https://github.com/nvbn/thefuck"><code>fuck</code></a> を妨害することだけが存在意義。
-じゃあ <code>dc</code> って邪魔だから消せば良いじゃん、と思うじゃないですか、そうはいかない。</p>
+<p>みたいな出力でtypoしたことに気付きかなりのストレス源であるコイツの正体は逆ポーランド式電卓<sup class="footnote-reference"><a href="#2">2</a></sup>です、
+そんなことは <code>man dc(1)</code><sup class="footnote-reference"><a href="#3">3</a></sup>を読めばいいので今回問題にはしません。<br />
+使い方とかもどうでもいいんですよ。使わないので。</p>
+<p>そもそも現代の開発環境にRPN電卓っていらない<sup class="footnote-reference"><a href="#4">4</a></sup>ですよね。<br />
+もはやユーザのtypoを笑い<code>fuck</code><sup class="footnote-reference"><a href="#3">3</a></sup>を妨害することだけが存在意義。</p>
+<p><em>じゃあ <code>dc</code> って邪魔だから消せば良いじゃん</em> 、と思うじゃないですか。<br />
+そうはいかない。</p>
 <p><code>dc</code> は<a rel="external" href="https://www.gnu.org/software/bc/">GNU bc</a>を入れると抱き合わせで入ります。
-<a rel="external" href="https://www.kernel.org/doc/html/latest/process/changes.html"><code>bc</code>はLinuxのビルドに不可欠な依存関係</a>
-なので、Linux開発者の手元にはだいたい入るわけです。</p>
+<code>bc</code>はLinuxのビルドに不可欠な依存関係[^6]なので、Linux開発者の手元にはだいたい入るわけです。</p>
 <p>ひどいですね。</p>
+<div class="footnote-definition" id="1"><sup class="footnote-definition-label">1</sup>
+<p>そうじゃない人はこれからそうなります。</p>
+</div>
+<div class="footnote-definition" id="2"><sup class="footnote-definition-label">2</sup>
+<p>後置記法で計算する仕組みの電卓。 例: <code>1 + 2</code> → <code>1 2 +</code></p>
+</div>
+<div class="footnote-definition" id="3"><sup class="footnote-definition-label">3</sup>
+<p>https://linux.die.net/man/0/dc</p>
+</div>
+<div class="footnote-definition" id="4"><sup class="footnote-definition-label">4</sup>
+<p>かつて、エンジニアにHPのRPN電卓が必携だったような時代なら需要はあったと思います。</p>
+</div>
+<div class="footnote-definition" id="5"><sup class="footnote-definition-label">5</sup>
+<p>thefuckだよ。コマンドを打ち損じたときに正しいコマンドを推測して補完してくれるすごいやつだよ。 https://github.com/nvbn/thefuck</p>
+</div>
+<div class="footnote-definition" id="7"><sup class="footnote-definition-label">6</sup>
+<p>https://www.kernel.org/doc/html/latest/process/changes.html</p>
+</div>
 </main>
 <footer>
 <p>注があるものを除いて, このサイトの内容物は
