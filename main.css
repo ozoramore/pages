@@ -50,6 +50,13 @@ header * {
 	text-align: right;
 }
 
+.footnote-definition {
+	margin-bottom: 0.5rem;
+	p {
+		display: inline;
+	}
+}
+
 .lastupdate {
 	margin: 1vh;
 	text-align: right;
