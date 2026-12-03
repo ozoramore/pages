@@ -117,10 +117,10 @@ h3::before {
 }
 
 /* 本文内の諸表現 */
-p {
+/* p {
 	margin: 0;
 	padding: 0;
-}
+} */
 
 b {
 	font-size: 110%;

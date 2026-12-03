@@ -17,18 +17,20 @@
 いろいろと記事があるので見てみてください。</p>
 <hr />
 <p>Un*x系のshellでうねうねと操作をしているとき、
-<code>cd</code> しようとして <code>dc</code> してしまうことがありませんか？
+<code>cd</code> しようとして <code>dc</code> してしまうことがありませんか？<br />
 誰にだってありますよね。<sup class="footnote-reference"><a href="#1">1</a></sup></p>
 <pre><code>dc: Will not attempt to process directory ../
 </code></pre>
-<p>みたいな出力でtypoしたことに気付きかなりのストレス源であるコイツの正体は逆ポーランド式電卓<sup class="footnote-reference"><a href="#2">2</a></sup>です、
-そんなことは <code>man dc(1)</code><sup class="footnote-reference"><a href="#3">3</a></sup>を読めばいいので今回問題にはしません。<br />
-使い方とかもどうでもいいんですよ。使わないので。</p>
+<p>みたいな出力でtypoしたことに気付きかなりのストレス源である<code>dc</code>。</p>
+<p><a rel="external" href="https://ja.wikipedia.org/wiki/Dc_(UNIX)">Wikipediaの記事</a>
+を読めばわかるように、ベル研究所で開発された逆ポーランド式電卓<sup class="footnote-reference"><a href="#2">2</a></sup>です。<br />
+そんなことは <code>man dc(1)</code><sup class="footnote-reference"><a href="#3">3</a></sup>を読めばいいので今回問題にはしません。</p>
+<p>使い方とかもどうでもいいんですよ。使わないので。</p>
 <p>そもそも現代の開発環境にRPN電卓っていらない<sup class="footnote-reference"><a href="#4">4</a></sup>ですよね。<br />
 もはやユーザのtypoを笑い<code>fuck</code><sup class="footnote-reference"><a href="#5">5</a></sup>を妨害することだけが存在意義。</p>
-<p><em>じゃあ <code>dc</code> って邪魔だから消せば良いじゃん</em> 、と思うじゃないですか。<br />
-そうはいかない。</p>
-<p><code>dc</code> は<a rel="external" href="https://www.gnu.org/software/bc/">GNU bc</a>を入れると抱き合わせで入ります。
+<p><em>じゃあ <code>dc</code> って邪魔だから消せば良いじゃん</em> 、と思うじゃないですか。</p>
+<p>そうはいかない。</p>
+<p><code>dc</code> は<a rel="external" href="https://www.gnu.org/software/bc/">GNU bc</a>を入れると抱き合わせで入ります。<br />
 <code>bc</code>はLinuxのビルドに不可欠な依存関係<sup class="footnote-reference"><a href="#6">6</a></sup>なので、Linux開発者の手元にはだいたい入るわけです。</p>
 <p>ひどいですね。</p>
 <h2 id="追記">追記</h2>
